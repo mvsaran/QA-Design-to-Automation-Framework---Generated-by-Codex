@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [LoginAutomationSuite]" guice-stage="DEVELOPMENT" verbose="0">
+  <test thread-count="5" name="Authentication Tests(failed)" verbose="0">
+    <classes>
+      <class name="com.example.tests.ValidationTest">
+        <methods>
+          <include name="blankPassword_shouldShowValidationMessage"/>
+          <include name="tearDown"/>
+          <include name="setUp"/>
+          <include name="passwordField_shouldRemainMasked"/>
+          <include name="blankUsername_shouldShowValidationMessage"/>
+        </methods>
+      </class> <!-- com.example.tests.ValidationTest -->
+      <class name="com.example.tests.LoginTest">
+        <methods>
+          <include name="tearDown"/>
+          <include name="validLoginWithEmail_shouldNavigateToDashboard"/>
+          <include name="forgotPassword_shouldNavigateToResetPage"/>
+          <include name="setUp"/>
+          <include name="validLoginWithUsername_shouldNavigateToDashboard"/>
+          <include name="invalidLogin_shouldShowErrorMessage"/>
+        </methods>
+      </class> <!-- com.example.tests.LoginTest -->
+      <class name="com.example.tests.LogoutTest">
+        <methods>
+          <include name="tearDown"/>
+          <include name="setUp"/>
+          <include name="logout_shouldTerminateSessionAndReturnToLoginPage"/>
+        </methods>
+      </class> <!-- com.example.tests.LogoutTest -->
+    </classes>
+  </test> <!-- Authentication Tests(failed) -->
+</suite> <!-- Failed suite [LoginAutomationSuite] -->
